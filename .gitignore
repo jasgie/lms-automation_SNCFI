@@ -1,0 +1,26 @@
+# Sensitive — never commit
+auth.json
+schedule.json
+start_class.log
+upload_lessons.log
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Runtime / debug
+debug/
+errors/
+launchers/
+lessons/
+__pycache__/
+*.pyc
+*.pyo
+
+# Internal build helpers (HCCI workspace only)
+_patch_sncfi.py
+build_sncfi.bat
+setup_sncfi_workspace.py
+_lms_app_sncfi.py
+_sncfi_tmp/
